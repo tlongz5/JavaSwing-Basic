@@ -1,0 +1,5 @@
+Do Uong - a433 - DH3 - 700 - 1000 - true
+Mon An - b7 - b79 - 700 - 1000 - false
+Do Uong - c6 - c88 - 400 - 1000 - true
+Do Uong - d8 - s3 - 200 - 1000 - false
+Mon An - g99 - m9 - 700 - 1000 - true

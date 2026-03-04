@@ -1,0 +1,10 @@
+Dien Thoai - iPhone 13 - DT01 - 15000 - 18000 - 500
+May Tinh Bang - iPad Air - MT01 - 12000 - 16000 - 11
+Dien Thoai - Samsung S22 - DT02 - 14000 - 17000 - 450
+May Tinh Bang - Galaxy Tab S8 - MT02 - 11000 - 15000 - 12
+Dien Thoai - Xiaomi 12 - DT03 - 9000 - 12000 - 300
+May Tinh Bang - Lenovo Tab P11 - MT03 - 8000 - 11000 - 10
+Dien Thoai - Oppo Reno8 - DT04 - 7000 - 9500 - 250
+May Tinh Bang - Huawei MatePad - MT04 - 10000 - 13500 - 11
+Dien Thoai - Vivo V25 - DT05 - 6500 - 9000 - 200
+May Tinh Bang - Samsung Tab A8 - MT05 - 7500 - 10000 - 10
